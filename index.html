@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name – Machine learning projects</title>
+  <meta name="description" content="Portfolio of machine learning and LLM projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#">Your Name</a>
+    <nav aria-label="Main">
+      <a href="#demo">Demo</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>I'm learning how language models work by building them.</h1>
+      <p class="lead">Below is the smallest language model there is. It counts which character follows which, then predicts the next one. Type something and try it.</p>
+
+      <div class="demo" id="demo">
+        <label for="prompt">Your text</label>
+        <input id="prompt" type="text" value="machine lear" autocomplete="off" spellcheck="false">
+        <p class="hint">Most likely next character:</p>
+        <ul id="predictions" aria-live="polite"></ul>
+        <button id="generate" type="button">Generate 80 characters</button>
+        <p id="output" class="output"></p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul class="projects">
+        <li>
+          <h3><a href="https://github.com/your-username/char-language-model">Character language model</a></h3>
+          <p>A bigram model trained on a text file with PyTorch. First step toward a small GPT.</p>
+          <p class="tags">PyTorch, Python</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/your-username/project-two">Project two</a></h3>
+          <p>Replace this with one sentence on what it does and what you learned.</p>
+          <p class="tags">Python</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Write two or three sentences here: what you are studying, what you want to build next, and how people can reach you.</p>
+      <p><a href="https://github.com/your-username">GitHub</a> &nbsp; <a href="mailto:you@example.com">Email</a></p>
+    </section>
+  </main>
+
+  <footer><p>Built with plain HTML, CSS and JavaScript.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
