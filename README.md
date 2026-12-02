@@ -1,3 +1,6 @@
+<img width="777" height="152" alt="Screenshot 2026-12-01 190105" src="https://github.com/user-attachments/assets/6fa069fc-4564-4404-93fb-fe2d7aaa9574" />
+<img width="806" height="141" alt="Screenshot 2026-12-01 190024" src="https://github.com/user-attachments/assets/bee7c864-0411-4b56-9918-fa2f4e080e0d" />
+<img width="812" height="575" alt="Screenshot 2026-12-01 185918" src="https://github.com/user-attachments/assets/b7bd9044-d282-4cb6-bf17-be559f79f626" />
 
 
 # Portfolio site
